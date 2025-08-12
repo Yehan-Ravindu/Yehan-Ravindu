@@ -5,7 +5,7 @@
 
 - 📫 How to reach me **yehan.mg@gmail.com**
 
-- ⚡ I'm Undergraduate at **SLIATE(HNDIT)**
+- ⚡ I'm Undergraduate at **SLIATE (HNDIT)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
